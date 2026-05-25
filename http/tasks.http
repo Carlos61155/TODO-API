@@ -1,0 +1,29 @@
+@baseUrl = http://localhost:3000
+### CREATE TASK
+POST {{baseUrl}}/task
+Content-Type: application/json
+
+{
+    "title": "Preparar um código para começar o dia",
+    "description": "Fazer um café coado bem quentinho"
+}
+
+### LIST ALL TASKS
+GET {{baseUrl}}/task
+
+###GET TASK BY ID
+GET {{baseUrl}}/task/1
+
+### EDIT TASK
+
+PUT {{baseUrl}}/task/1
+Content-Type: application/json
+
+{
+    "title": "Preparar um código para começar o dia",
+    "description": "Fazer um café coado bem quentinho",
+    "completed": true
+}
+ 
+### DELETE TASK
+DELETE {{baseUrl}}/task/2
